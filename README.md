@@ -1,31 +1,37 @@
 # Individual Accessories
 
-**Requires VISE (VI Script Extender).** Install and enable VISE before launching the mod.
+Equip or remove hats and glasses for Jason and Lucia from the original item wheel. Choose **Individual** to change only the character you control, or **Both / Dupla** to change the selected accessory for both characters.
 
-Customize Jason and Lucia independently using the original accessory wheel. Equip or remove hats and glasses without your partner automatically copying your accessories.
+[Download v1.2.0](https://github.com/amatheusrrrf-wq/Individual-Accessories/releases/tag/v1.2.0) · [Source for v1.2.0](Individual-Accessories-v1.2.0-Source.zip) · [Build instructions](BUILD.md)
 
-## Features
-- Individual mode changes only the controlled character.
-- Both / Dupla mode applies the selected accessory to both characters.
-- Changing hats does not affect glasses, and vice versa.
-- The original wheel behavior remains available when the submenu is closed.
+## Install on Windows
+
+1. Enable **VISE (VI Script Extender)** and close the game.
+2. Download **one** release ZIP, either **EN** or **PT-BR**. Both contain the same plugin filename.
+3. Extract `RodaHUD.asi` into the **VISE plugins folder**. On LMB 0.8.1, the destination is `bin/plugins/RodaHUD.asi`. Remove any duplicate copies before starting the game.
+
+To uninstall, close the game and remove only `RodaHUD.asi` from the plugins folder.
 
 ## Controls
-1. Open the accessory wheel.
-2. D-pad Right: hat submenu. D-pad Left: glasses submenu.
-3. D-pad Up: Individual. D-pad Down: Both / Dupla.
-4. Press A to confirm.
 
-Controller only. Keyboard and mouse are not currently supported.
+Highlight the accessory with your mouse or controller. You can switch between the keyboard and controller without unplugging either device.
 
-## Installation
-Choose one language ZIP (English or Brazilian Portuguese) from [Releases](../../releases) once published. In the LMB launcher, open Mods > Add Mod and select the ZIP. Enable VISE. Do not install both language versions at the same time.
+| Action | Keyboard | Controller |
+| --- | --- | --- |
+| Open the hat submenu | → | D-pad right |
+| Open the glasses submenu | ← | D-pad left |
+| Choose Individual | ↑ | D-pad up |
+| Choose Both / Dupla | ↓ | D-pad down |
+| Confirm with the game's usual action | Enter by default | A |
+| Return to the card | ← for hats, → for glasses | Same D-pad direction |
 
-## Compatibility
-Tested on LarpMoreBetter (LMB) 0.8.1 with VISE 0.9.1. Other ports have not yet been tested.
+**Confirming directly on the card uses Both.** Each new submenu starts in Both. To change only your character, select Individual and confirm while the submenu is open. Close the hat submenu before using up or down to change hat style. Mouse aiming and clicking follow your game's bindings.
 
-## Project status
-Initial release in preparation.
+## Compatibility and diagnostics
+
+Development setup: Windows x64, LMB 0.8.1, game build 1.0.2.1 and VISE 0.9.1. The v1.2.0 input changes were tested with simulated inputs. If you report a problem, include your runner version, input device and the steps you took.
+
+The plugin writes diagnostic events to the local VISE log. If you share a report, review it first and include only relevant `Roda` lines. The full log may contain local paths.
 
 PortWatch verification: 
 
