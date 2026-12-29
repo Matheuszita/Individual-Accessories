@@ -1,6 +1,6 @@
-# Build Individual Accessories v1.2.1
+# Build Individual Accessories v1.2.2
 
-Extract Individual-Accessories-v1.2.1-Source.zip and use EN or PT-BR. Use ponte/foco.rs inside that archive. The standalone accessory_focus.rs in the repository is historical. Windows x64, game 1.0.2.1. The bundled VISE SDK headers use ABI 1.10. See ponte/sdk/LICENSE.VISE.
+Extract Individual-Accessories-v1.2.2-Source.zip and use EN or PT-BR. Use ponte/foco.rs inside that archive. Windows x64, game 1.0.2.1. The bundled VISE SDK headers use ABI 1.10. See ponte/sdk/LICENSE.VISE.
 
 ## Build and run offline tests
 
@@ -14,7 +14,7 @@ rustc --edition=2021 --test ponte/foco.rs -o target/foco_test.exe
 & ./simulador/executar.cmd
 ~~~
 
-The plugin is target/hud/RodaHUD.asi. The transacao argument enables both protection flags. Keep the simulator in its own directory. **Never install the simulated SDL3.dll.** Simulator profiles 0 through 9 each cover 192 cases. The simulator uses the production HUD with a synthetic wheel focus, fake host, fake timing and emulated outfit operations. See the two user guides for optional RodaHUD.ini settings. Detailed state and hook traces are off in the plugin. Only status and failure messages remain. The simulator records test choices and event counters internally.
+The plugin is target/hud/RodaHUD.asi. The transacao argument enables both protection flags. Keep the simulator in its own directory. **Never install the simulated SDL3.dll.** The simulator runs the same 192 cases under 10 input profiles for each of three image layouts (original, LMB and Darner). Inspect simulador/resultado-<layout>-<profile>.txt for each run. The simulator uses the production HUD with a synthetic wheel focus, fake host, fake timing and emulated outfit operations. See the two user guides for optional RodaHUD.ini settings. Detailed state and hook traces are off in the plugin. Only status and failure messages remain. The simulator records test choices and event counters internally.
 
 ## Optional integration tests
 
@@ -32,8 +32,8 @@ virtual-sdl.exe "C:\path\to\SDL3.dll"
 
 Build timestamps may differ when recompiling.
 
-- PT-BR 5cb084ff6ff53367bff74c00fb9037b0d181ed7bd29deb6e732e6114306c4218
-- EN 324c5cffe1d3b512a903e429af336f1b27837e4491878065c13a1d0497902881
+- PT-BR 35045e2ff6f66ca666c1721999283879281eee8b4167a8a720d56008dd97a093
+- EN ff0e31b78d2fe570971b1f127d25c096a046dd352dc2700779eaa6c1e537eed5
 
 ## VISE offline core with HUD registration
 

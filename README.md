@@ -2,15 +2,13 @@
 
 Equip or remove hats and glasses for Jason and Lucia from the original item wheel. Choose **Individual** to change only the character you control, or **Both / Dupla** to change the selected accessory for both characters.
 
-[Download v1.2.1](https://github.com/Matheuszita/Individual-Accessories/releases/tag/v1.2.1) · [Source for v1.2.1](Individual-Accessories-v1.2.1-Source.zip) · [Build instructions](BUILD.md)
+[Download v1.2.2](https://github.com/Matheuszita/Individual-Accessories/releases/tag/v1.2.2) · [Source for v1.2.2](Individual-Accessories-v1.2.2-Source.zip) · [Build instructions](BUILD.md)
 
-## Changes in 1.2.1
+## Final release — v1.2.2
 
-**The submenu and Individual mode work again on LMB 0.9.1.** Native Setup changed the executable image size, so the mod no longer recognized the wheel or enabled partner protection. The mod now recognizes both layouts and checks all four outfit functions before enabling protection.
+This is my final release. I won’t be publishing further updates. The source, build instructions and regression tests are available for anyone who wants to fork the project and continue development.
 
-- Choose SDL3 or VISE XInput, or let the mod select automatically.
-- Configure alternate navigation and confirmation keys for custom keyboard and mouse layouts.
-- Removed detailed input, character and outfit traces from the public plugin.
+**Darner + VISE 1.2.0** can report a different executable size after a restart. The plugin now recognizes that layout alongside the original and LMB 0.9.1 layouts. All four outfit function checks remain in place.
 
 ## Install on Windows
 
@@ -48,13 +46,15 @@ Controller=Auto
 
 J opens glasses, L opens hats, I selects Individual and K selects Both. Use Navigation=Arrows to restore the default arrows. Controller options are Auto, SDL and XInput. See the guide in your ZIP for more bindings.
 
-## Tested setups
+## Verification
 
-Windows x64, game 1.0.2.1. Gameplay checks used the Portuguese development builds on LMB 0.9.1 with VISE 1.2.0 and Darner with VISE 0.9.7. Both final builds passed offline checks after diagnostic cleanup. Each passed the same 192 scenarios across 10 simulated input profiles.
+Windows x64, game 1.0.2.1. The Portuguese v1.2.2 build was tested in game on Darner v2026.12.24.04 with VISE 1.2.0. That session reported the original image layout. Both language builds passed the 192-case simulation across 10 input profiles for each of the three image layouts. The simulator uses a mock VISE host. The game binaries and saves are not distributed.
 
 ## Português
 
-A abinha e o modo Individual voltaram a funcionar no LMB 0.9.1. O novo executável mudou de tamanho e o mod deixou de reconhecer a roda. A versão 1.2.1 reconhece os dois formatos e mantém as verificações de proteção do parceiro.
+Esta é minha última versão. Não vou publicar novas atualizações. Deixo o código-fonte, o guia de compilação e os testes disponíveis para quem quiser criar um fork e continuar o projeto.
+
+Testei a v1.2.2 em jogo no Darner com VISE 1.2.0. O Darner com VISE 1.2.0 pode informar um tamanho de executável diferente após reiniciar. A versão 1.2.2 reconhece esse formato e preserva o suporte ao LMB 0.9.1 e ao formato original.
 
 Baixe o ZIP PT-BR e feche o jogo. No LMB 0.9.1, coloque RodaHUD.asi na pasta plugins ao lado de larp.exe. No Darner, use native/plugins. Use apenas um idioma. Para remover, feche o jogo e retire o plugin.
 
