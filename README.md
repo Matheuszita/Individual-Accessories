@@ -8,7 +8,11 @@ Equip or remove hats and glasses for Jason and Lucia from the original item whee
 
 This is my final release. I won’t be publishing further updates. The source, build instructions and regression tests are available for anyone who wants to fork the project and continue development.
 
-**Darner + VISE 1.2.0** can report a different executable size after a restart. The plugin now recognizes that layout alongside the original and LMB 0.9.1 layouts. All four outfit function checks remain in place.
+### Fixed in v1.2.2 — Darner with VISE 1.2.0
+
+- **What players saw.** After restarting from the F1 menu, the hat and glasses submenu could disappear. VISE still loaded RodaHUD.asi, but the mod could no longer identify the highlighted card or prevent the game from copying an accessory to the other character.
+- **Why it happened.** With the same Darner build, VISE reported the original game image on startup and the native Darner image after the restart. The two sizes differ. v1.2.1 rejected the second one and logged `RodaGuard unsupported target`.
+- **What changed.** v1.2.2 recognizes both images when reading wheel focus and checking outfits. The four function checks still run before Individual protection starts. You can keep your existing controls and RodaHUD.ini.
 
 ## Install on Windows
 
@@ -48,13 +52,19 @@ J opens glasses, L opens hats, I selects Individual and K selects Both. Use Navi
 
 ## Verification
 
-Windows x64, game 1.0.2.1. The Portuguese v1.2.2 build was tested in game on Darner v2026.12.24.04 with VISE 1.2.0. That session reported the original image layout. Both language builds passed the 192-case simulation across 10 input profiles for each of the three image layouts. The simulator uses a mock VISE host. The game binaries and saves are not distributed.
+Windows x64, game 1.0.2.1. The Portuguese v1.2.2 build was tested in game on Darner v2026.12.24.04 with VISE 1.2.0. The first launch reported the original image layout. After the F1 restart, the log confirmed `RodaGuard ready` on the native Darner layout. Both language builds passed the 192-case simulation across 10 input profiles for each of the three image layouts. The simulator uses a mock VISE host. The game binaries and saves are not distributed.
 
 ## Português
 
 Esta é minha última versão. Não vou publicar novas atualizações. Deixo o código-fonte, o guia de compilação e os testes disponíveis para quem quiser criar um fork e continuar o projeto.
 
-Testei a v1.2.2 em jogo no Darner com VISE 1.2.0. O Darner com VISE 1.2.0 pode informar um tamanho de executável diferente após reiniciar. A versão 1.2.2 reconhece esse formato e preserva o suporte ao LMB 0.9.1 e ao formato original.
+### Correção da v1.2.2 — Darner com VISE 1.2.0
+
+- **O que acontecia.** Depois de reiniciar pelo menu F1, a abinha do boné e dos óculos podia sumir. O VISE carregava o RodaHUD.asi, mas o mod deixava de identificar o cartão destacado e de impedir que o jogo copiasse a peça para o outro personagem.
+- **Por que acontecia.** Mesmo sem atualizar o Darner, o VISE identificava o executável original na abertura e o executável nativo do Darner após reiniciar. Como os tamanhos são diferentes, a v1.2.1 rejeitava o segundo e registrava `RodaGuard unsupported target`.
+- **O que mudou.** A v1.2.2 reconhece os dois formatos ao ler o foco da roda e conferir os acessórios. O mod continua verificando as quatro funções antes de ativar a proteção do modo Individual. Pode manter seus controles e o RodaHUD.ini.
+
+**Testes.** Testamos em jogo no Darner v2026.12.24.04 com VISE 1.2.0. Depois de reiniciar pelo F1, o log confirmou `RodaGuard ready` no executável nativo. Os dois idiomas passaram nos 192 casos simulados em 10 perfis de entrada para cada formato, incluindo o LMB 0.9.1.
 
 Baixe o ZIP PT-BR e feche o jogo. No LMB 0.9.1, coloque RodaHUD.asi na pasta plugins ao lado de larp.exe. No Darner, use native/plugins. Use apenas um idioma. Para remover, feche o jogo e retire o plugin.
 
